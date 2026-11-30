@@ -103,3 +103,18 @@ ServicoPermanencia servico = new SeguroDecorator(new LavagemDecorator(new Tarifa
 | Luiz Coral | [@Luizcoral](https://github.com/Luizcoral) | Padrão State: `EstadoVaga`, `VagaLivreState`, `VagaOcupadaState` e ligação com a classe `Vaga`. |
 | Bernardo | [@bernardosvent](https://github.com/bernardosvent) | Padrão Decorator: `ServicoPermanencia`, `TarifaBase`, `ServicoDecorator`, `LavagemDecorator` e `SeguroDecorator`. |
 | Mateus | [@mateusinacion](https://github.com/mateusinacion) | Classe `Main` com o fluxo completo, testes manuais no console e revisão final do README. |
+
+---
+
+## Parte 2 — Extensão dos Padrões (Equipe Extensora)
+
+Extensão do sistema de estacionamento preservando integralmente o código e o registro da equipe dona, ampliando os dois padrões previstos para o tema: adição do novo estado de vaga (`VagaReservadaState`) no padrão **State**.
+
+### Contribuição dos integrantes (Equipe Extensora)
+
+| Integrante | GitHub | Contribuição |
+|---|---|---|
+| Ian| [@NaiiiLr](https://github.com/NaiiiLr) | Padrão State: criação de `VagaReservadaState`, adição de `reservar` em `EstadoVaga`, atualização de `VagaLivreState`, `VagaOcupadaState` e suporte a reserva na classe `Vaga`. |
+| [Integrante 2] | [@github-2] | Padrão Decorator: implementação de um novo serviço extra estendendo `ServicoDecorator` (mantendo os decoradores existentes intactos). |
+| [Integrante 3] | [@github-3] | Classe `Main`: preservação do fluxo original e adição dos novos cenários demonstrando reserva de vaga, bloqueios/cancelamento e o novo serviço extra. |
+| [Integrante 4] | [@github-4] | Documentação: verificação dos cenários da extensão e complementação final do `README.md` (exemplos de execução, decisões técnicas). |
