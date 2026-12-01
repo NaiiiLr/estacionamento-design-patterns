@@ -114,7 +114,7 @@ Extensão do sistema de estacionamento preservando integralmente o código e o r
 
 | Integrante | GitHub | Contribuição |
 |---|---|---|
-| Ian| [@NaiiiLr](https://github.com/NaiiiLr) | Padrão State: criação de `VagaReservadaState`, adição de `reservar` em `EstadoVaga`, atualização de `VagaLivreState`, `VagaOcupadaState` e suporte a reserva na classe `Vaga`. |
+| Ian | [@NaiiiLr](https://github.com/NaiiiLr) | Padrão State: criação de `VagaReservadaState`, adição de `reservar` em `EstadoVaga`, atualização de `VagaLivreState`, `VagaOcupadaState` e suporte a reserva na classe `Vaga`. |
 | Cristoffer Martins | [@cristoffer21](https://github.com/cristoffer21) | Padrão Decorator: criação de `ManobristaDecorator`, novo serviço extra (R$ 20,00 por padrão) estendendo `ServicoDecorator`, mantendo os decoradores existentes intactos. |
-| [Integrante 3] | [@github-3] | Classe `Main`: preservação do fluxo original e adição dos novos cenários demonstrando reserva de vaga, bloqueios/cancelamento e o novo serviço extra. |
+| Nathan | [@NathanHF](https://github.com/NathanHF) | Classe `Main`: preservação do fluxo original e adição dos novos cenários demonstrando reserva de vaga, bloqueios/cancelamento e o novo serviço extra. |
 | [Integrante 4] | [@github-4] | Documentação: verificação dos cenários da extensão e complementação final do `README.md` (exemplos de execução, decisões técnicas). |
